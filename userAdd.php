@@ -40,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } else if (!addUser($viewName, $userId, $userPw)) {
         $error = '登録できませんでした。';
     } else {
-        $_SESSION['flash_success'] = '新規登録が完了しました！ログインしてください。';
+        $_SESSION['flash_success'] = "新規登録が完了しました！\nログインしてください。";
         header('Location: index.php');
         exit;
     }

@@ -59,7 +59,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if ($error === '' && passwordChange($userId, $new_userPw)) {
-        $_SESSION['flash_success'] = 'パスワードを変更しました！新しいパスワードでログインしてください。';
+        $_SESSION['flash_success'] = "パスワードを変更しました！\n新しいパスワードでログインしてください。";
         header('Location: index.php');
         exit;
     } else if ($error === '') {

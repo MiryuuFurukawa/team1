@@ -54,7 +54,7 @@ unset($_SESSION['flash_success']);
     <main>
         <h2>ログイン</h2>
         <?php if ($successMsg !== ''): ?>
-            <p style="color:#63C2BC;"><?= htmlspecialchars($successMsg, ENT_QUOTES, 'UTF-8') ?></p>
+            <p style="color:#63C2BC;"><?= nl2br(htmlspecialchars($successMsg, ENT_QUOTES, 'UTF-8')) ?></p>
         <?php endif; ?>
         <?php if ($err !== ''): ?>
             <p style="color:red;"><?= htmlspecialchars($err, ENT_QUOTES, 'UTF-8') ?></p>
