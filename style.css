@@ -154,6 +154,12 @@ header h1 a:active {
     border-radius: 6px 6px 0 0;
 }
 
+.user-name {
+    color: #fff;
+    font-weight: bold;
+    margin:0 0 auto auto;
+}
+
 /* ボタンオンマウスで半透明にする */
 #login-btn:hover,
 .userAdd:hover,
