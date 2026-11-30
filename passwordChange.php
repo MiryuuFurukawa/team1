@@ -105,7 +105,7 @@ function passwordchange($userId, $new_userPw, )
     <header>
         <h1><a href="questions.php">アイデア倉庫</a></h1>
         <?php if (isLoggedIn()): ?>
-            <span class="user-name">ようこそ、<?= htmlspecialchars($_SESSION['user']['name'], ENT_QUOTES, 'UTF-8') ?> さん</span>
+            <span class="user-name">ログイン中：<?= htmlspecialchars($_SESSION['user']['name'], ENT_QUOTES, 'UTF-8') ?> さん</span>
         <?php endif; ?>
         <div class="header-btn">
             <form action="questions.php" method="GET">
