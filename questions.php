@@ -43,6 +43,20 @@ $offset = ($page - 1) * $num;
 
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.querySelector('input[type="search"]');
+            if (!searchInput) return;
+
+            searchInput.addEventListener('input', (e) => {
+                if (e.target.value === '') {
+                    window.location.href = 'questions.php';
+                }
+            });
+        });
+    </script>
+
 </head>
 
 <body>
@@ -52,7 +66,7 @@ $offset = ($page - 1) * $num;
             <span class="user-name">ログイン中：<?= htmlspecialchars($_SESSION['user']['name'], ENT_QUOTES, 'UTF-8') ?> さん</span>
         <?php endif; ?>
         <div class="header-btn">
-            
+
             <form action="questions.php" method="GET">
                 <input type="submit" id="current-btn" value="質問一覧">
             </form>
