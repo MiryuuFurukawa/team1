@@ -49,7 +49,7 @@ $offset = ($page - 1) * $num;
     <header class="header" id="js-header">
         <h1><a href="questions.php">アイデア倉庫</a></h1>
         <?php if (isLoggedIn()): ?>
-            <span class="user-name">ようこそ、<?= htmlspecialchars($_SESSION['user']['name'], ENT_QUOTES, 'UTF-8') ?> さん</span>
+            <span class="user-name"><?= htmlspecialchars($_SESSION['user']['name'], ENT_QUOTES, 'UTF-8') ?> さんログイン中</span>
         <?php endif; ?>
         <div class="header-btn">
             
