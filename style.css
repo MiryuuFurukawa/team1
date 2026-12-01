@@ -424,6 +424,8 @@ h2 {
 
 .question-text {
     margin-top: 1.2rem;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 .question-time {
